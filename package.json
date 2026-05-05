@@ -1,0 +1,8 @@
+{
+  "name": "fxp-repro",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "fast-xml-parser": "5.7.0"
+  }
+}
